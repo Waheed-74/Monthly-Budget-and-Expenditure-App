@@ -41,7 +41,7 @@ The AI assistant uses Groq and only runs when you press a button. Everything els
 2. In your app folder copy `.streamlit/secrets.toml.example` to `.streamlit/secrets.toml` and paste your key:
 
 ```
-GROQ_API_KEY = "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"
+GROQ_API_KEY = "gsk.....
 GROQ_MODEL = "llama-3.3-70b-versatile"
 ```
 
